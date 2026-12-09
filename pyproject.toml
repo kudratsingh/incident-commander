@@ -3,7 +3,7 @@ name = "incident-commander"
 version = "0.1.0"
 description = "Autonomous AI SRE agent that investigates, remediates, and learns from production incidents on the Incident Platform."
 authors = [
-    { name = "Kudrat Singh", email = "singhkudrat1999@gmail.com" }
+    { name = "Kudrat Singh", email = "119715546+kudratsingh@users.noreply.github.com" }
 ]
 requires-python = ">=3.12,<3.13"
 dependencies = [
